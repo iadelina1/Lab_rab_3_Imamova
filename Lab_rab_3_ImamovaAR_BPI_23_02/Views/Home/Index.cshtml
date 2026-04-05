@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Главная";
+}
+
+<div class="text-center py-5">
+    <h1 class="display-4 fw-bold mb-5 text-dark">Лабораторная работа №3</h1>
+
+    <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 bg-white p-3">
+                <div class="card-body">
+                    <div class="display-5 mb-3 text-primary"></div>
+                    <h5 class="fw-bold">Простой список</h5>
+                    <p class="small text-muted">Вывод данных без изменений</p>
+                    <a asp-action="FirstViewMethod" class="btn btn-primary w-100 mt-2">Открыть</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow border-0 bg-white p-3">
+                <div class="card-body">
+                    <div class="display-5 mb-3 text-success"></div>
+                    <h5 class="fw-bold">Таблица</h5>
+                    <p class="small text-muted">Сортировка через Comparer</p>
+                    <a asp-action="SecondViewMethod" class="btn btn-success w-100 mt-2">Открыть</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 bg-white p-3">
+                <div class="card-body">
+                    <div class="display-5 mb-3 text-info"></div>
+                    <h5 class="fw-bold">Группировка</h5>
+                    <p class="small text-muted">Разделение по алфавиту</p>
+                    <a asp-action="ThirdViewMethod" class="btn btn-info text-white w-100 mt-2">Открыть</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
